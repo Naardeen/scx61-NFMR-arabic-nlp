@@ -1,0 +1,4 @@
+data/sanad.csv
+__pycache__/
+*.pyc
+.env

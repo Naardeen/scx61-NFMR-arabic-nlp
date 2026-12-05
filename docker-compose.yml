@@ -1,0 +1,18 @@
+x-spark: &spark
+  build: .
+  image: scx61-arabic-nlp
+  volumes: [".:/app"]
+
+services:
+  spark-master:
+    <<: *spark
+    hostname: spark-master
+    command: bash -c 'exec "$$(python -c "import pyspark,os;print(os.path.dirname(pyspark.__file__))")/bin/spark-class" org.apache.spark.deploy.master.Master --host spark-master'
+    ports: ["8080:8080"]
+
+  spark-worker:
+    <<: *spark
+    command: bash -c 'exec "$$(python -c "import pyspark,os;print(os.path.dirname(pyspark.__file__))")/bin/spark-class" org.apache.spark.deploy.worker.Worker spark://spark-master:7077 --cores 1 --memory 1g'
+    depends_on: [spark-master]
+    deploy:
+      replicas: 2
