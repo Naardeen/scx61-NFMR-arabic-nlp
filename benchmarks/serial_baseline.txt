@@ -1,0 +1,50 @@
+rows=45500 train=36319 test=9181 normalize=False
+
+=== LogisticRegression: macro-F1=0.9759 time=23.46s
+              precision    recall  f1-score   support
+
+     Culture      0.962     0.967     0.964      1331
+     Finance      0.987     0.971     0.979      1279
+     Medical      0.975     0.983     0.979      1332
+    Politics      0.973     0.980     0.976      1269
+    Religion      0.967     0.952     0.959      1341
+      Sports      0.997     0.993     0.995      1330
+        Tech      0.970     0.985     0.978      1299
+
+    accuracy                          0.976      9181
+   macro avg      0.976     0.976     0.976      9181
+weighted avg      0.976     0.976     0.976      9181
+
+
+=== NaiveBayes: macro-F1=0.9583 time=0.24s
+              precision    recall  f1-score   support
+
+     Culture      0.922     0.962     0.941      1331
+     Finance      0.992     0.929     0.959      1279
+     Medical      0.944     0.986     0.964      1332
+    Politics      0.973     0.969     0.971      1269
+    Religion      0.964     0.893     0.927      1341
+      Sports      0.997     0.989     0.993      1330
+        Tech      0.925     0.982     0.953      1299
+
+    accuracy                          0.958      9181
+   macro avg      0.959     0.958     0.958      9181
+weighted avg      0.959     0.958     0.958      9181
+
+
+=== LinearSVC: macro-F1=0.9796 time=3.93s
+              precision    recall  f1-score   support
+
+     Culture      0.968     0.973     0.970      1331
+     Finance      0.986     0.980     0.983      1279
+     Medical      0.980     0.983     0.981      1332
+    Politics      0.983     0.982     0.983      1269
+    Religion      0.969     0.959     0.964      1341
+      Sports      0.996     0.996     0.996      1330
+        Tech      0.975     0.985     0.980      1299
+
+    accuracy                          0.980      9181
+   macro avg      0.980     0.980     0.980      9181
+weighted avg      0.980     0.980     0.980      9181
+
+TOTAL TIME: 73.07s

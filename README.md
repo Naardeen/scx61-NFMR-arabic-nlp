@@ -42,7 +42,7 @@ Fault-tolerance test: kill a Spark worker during training, show whether the job 
 | LogisticRegression | 0.9759 | 0.9759 |
 | NaiveBayes | 0.9583 | 0.9576 |
 
-Total time: 85.88 s (raw), 82.72 s (normalized).
+Total time: 73.07 s (raw), 100.56 s (normalized). One run each; timings vary between runs.
 
 F1 per category (LinearSVC):
 | Category | raw | normalized |
