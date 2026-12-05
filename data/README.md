@@ -5,4 +5,4 @@
 - **Licence:** TODO, check it on the official Mendeley page.
 - **Get it:** `bash run.sh up` then `bash data/download.sh`
 
-`sample/sample.csv` holds 700 real articles (100 per category), created by `download.sh`.Its scores mean nothing. `download.sh` replaces it with 700 real articles; commit that file.
+`sample/sample.csv` holds 700 real articles (100 per category), created by `download.sh`.
