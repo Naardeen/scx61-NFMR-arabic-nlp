@@ -5,7 +5,7 @@
 
 | Name | Student ID | GitHub |
 |---|---|---|
-| Nardeen Shokry | TODO | Naardeen |
+| Nardeen Shokry | 23100621 | Naardeen |
 | Mahmoud | 23100560 | fathy999a |
 | Farah | 23100438 | Farahhassan87 |
 | Rahma | 23100259 | TODO |
