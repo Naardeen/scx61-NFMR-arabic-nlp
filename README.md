@@ -1,10 +1,14 @@
 # Arabic news classification on a Spark cluster
 
 ## Team
-SCx61 Distributed Computing, BFCAI Benha University, Fall 2026.
+**NFMR**, SCx61 Distributed Computing, BFCAI Benha University, Fall 2026.
+
 | Name | Student ID | GitHub |
 |---|---|---|
-| TODO | TODO | TODO |
+| Nardeen Shokry | TODO | Naardeen |
+| Mahmoud | 23100560 | fathy999a |
+| Farah | 23100438 | Farahhassan87 |
+| Rahma | 23100259 | TODO |
 
 ## Demo
 TODO
