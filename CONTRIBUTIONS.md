@@ -1,3 +1,8 @@
-|     Name    | GitHub | Files / parts owned | % |
-|narden shokry|Naardeen|---|---|
-| | | | |
+# Contributions
+
+| Name | GitHub | Files / parts owned | % |
+|---|---|---|---|
+| Nardeen Shokry | Naardeen | Cluster, benchmarks, extension: docker-compose.yml, Dockerfile, run.sh, benchmarks/ | 25 |
+| Mahmoud | TODO | Spark pipeline: src/distributed/ | 25 |
+| Farah | TODO | Data and serial baseline: data/, src/serial/, src/common/ | 25 |
+| Rahma | TODO | Testing and documentation: tests/, docs/, README.md | 25 |
