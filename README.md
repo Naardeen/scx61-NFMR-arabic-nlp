@@ -28,7 +28,7 @@ Fault-tolerance test: kill a Spark worker during training, show whether the job 
 ## Quick start
     bash run.sh up
     bash run.sh check
-    bash run.sh serial                          # synthetic smoke data
+    bash run.sh serial                          #  real 700-article sample
     bash data/download.sh                       # real data
     bash run.sh serial --data data/sanad.csv
     bash run.sh serial --data data/sanad.csv --normalize
