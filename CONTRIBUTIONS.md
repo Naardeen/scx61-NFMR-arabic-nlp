@@ -1,3 +1,3 @@
-| Name | GitHub | Files / parts owned | % |
-|---|---|---|---|
+|     Name    | GitHub | Files / parts owned | % |
+|narden shokry|Naardeen|---|---|
 | | | | |
