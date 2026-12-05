@@ -1,0 +1,50 @@
+rows=45500 train=36319 test=9181 normalize=True
+
+=== LogisticRegression: macro-F1=0.9759 time=25.99s
+              precision    recall  f1-score   support
+
+     Culture      0.962     0.966     0.964      1331
+     Finance      0.987     0.972     0.980      1279
+     Medical      0.976     0.983     0.980      1332
+    Politics      0.973     0.979     0.976      1269
+    Religion      0.965     0.952     0.959      1341
+      Sports      0.997     0.993     0.995      1330
+        Tech      0.970     0.985     0.978      1299
+
+    accuracy                          0.976      9181
+   macro avg      0.976     0.976     0.976      9181
+weighted avg      0.976     0.976     0.976      9181
+
+
+=== NaiveBayes: macro-F1=0.9576 time=0.24s
+              precision    recall  f1-score   support
+
+     Culture      0.917     0.959     0.938      1331
+     Finance      0.992     0.928     0.959      1279
+     Medical      0.947     0.986     0.966      1332
+    Politics      0.972     0.968     0.970      1269
+    Religion      0.962     0.890     0.925      1341
+      Sports      0.997     0.989     0.993      1330
+        Tech      0.924     0.982     0.952      1299
+
+    accuracy                          0.958      9181
+   macro avg      0.959     0.958     0.958      9181
+weighted avg      0.959     0.958     0.957      9181
+
+
+=== LinearSVC: macro-F1=0.9797 time=5.73s
+              precision    recall  f1-score   support
+
+     Culture      0.968     0.973     0.970      1331
+     Finance      0.987     0.981     0.984      1279
+     Medical      0.980     0.983     0.981      1332
+    Politics      0.983     0.980     0.981      1269
+    Religion      0.968     0.961     0.965      1341
+      Sports      0.996     0.995     0.996      1330
+        Tech      0.976     0.985     0.980      1299
+
+    accuracy                          0.980      9181
+   macro avg      0.980     0.980     0.980      9181
+weighted avg      0.980     0.980     0.980      9181
+
+TOTAL TIME: 100.56s
